@@ -1,0 +1,94 @@
+/* ========== COLORS - Warm Earth Tones ========== */
+:root {
+  --brown: #6B4A2F;      /* dark brown for headings */
+  --terracotta: #A9714B; /* warm brown for buttons */
+  --cream: #F7F0E8;     /* light background */
+  --white: #FFFFFF;
+  --text: #2E2A26;
+}
+
+/* ========== GENERAL ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--cream);
+  color: var(--text);
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+/* ========== HEADER ========== */
+header {
+  background-color: var(--brown);
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+header h1 {
+  font-size: 32px;
+}
+
+header p {
+  margin: 10px 0 20px 0;
+  opacity: 0.9;
+}
+
+.button {
+  background-color: var(--terracotta);
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  display: inline-block;
+}
+
+/* ========== MAIN CONTENT ========== */
+main {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.card {
+  background-color: var(--white);
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.card h2 {
+  color: var(--brown);
+  margin-bottom: 10px;
+}
+
+.card h3 {
+  margin-top: 15px;
+  color: var(--terracotta);
+}
+
+.card p {
+  margin-bottom: 10px;
+}
+
+/* ========== SKILLS ========== */
+.skill {
+  display: inline-block;
+  background-color: #EDE0D4;
+  padding: 6px 12px;
+  border-radius: 20px;
+  margin: 4px;
+  font-size: 14px;
+}
+
+/* ========== FOOTER ========== */
+footer {
+  text-align: center;
+  padding: 20px;
+  opacity: 0.7;
+  font-size: 14px;
+}
